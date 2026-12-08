@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Surprise For You ❤️</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="pink">
+
+  <!-- Theme selection -->
+  <nav class="theme-picker">
+    <span>Choose your vibe 💗</span>
+    <button class="theme-dot pink" data-theme="pink" title="Pink"></button>
+    <button class="theme-dot cinematic" data-theme="cinematic" title="Red and black"></button>
+    <button class="theme-dot anime" data-theme="anime" title="Pastel anime"></button>
+    <button class="theme-dot gold" data-theme="gold" title="Rose gold"></button>
+  </nav>
+
+  <main class="app">
+
+    <!-- PAGE 1: ENTER WIFE'S NAME -->
+    <section class="page active" id="page-welcome">
+      <div class="floating-heart">❤️</div>
+
+      <p class="eyebrow">A little surprise awaits you</p>
+      <h1 class="script-heading">Hello, my love!</h1>
+
+      <p class="lead">
+        Before entering, tell me...
+        Who is your beautiful wife and wiht your wife name enter her husband name also leaving without any space between husband and wife name and all in small letter? 💗
+      </p>
+
+      <input
+        type="text"
+        id="wife-name"
+        placeholder="Enter your wife's name..."
+        autocomplete="off"
+      >
+
+      <button class="primary-btn" id="check-name">
+        Unlock my surprise ❤️
+      </button>
+
+      <p id="name-error" class="error-message"></p>
+    </section>
+
+
+    <!-- PAGE 2: HEART EXPLOSION -->
+    <section class="page" id="page-hearts">
+      <div id="heart-explosion"></div>
+
+      <h1 class="script-heading">Correct answer! ❤️</h1>
+      <p class="lead">
+        You found your one and only!
+      </p>
+
+      <button class="primary-btn" data-next="page-letter">
+        Continue my love 💌
+      </button>
+    </section>
+
+
+    <!-- PAGE 3: FLOATING LOVE LETTER -->
+    <section class="page" id="page-letter">
+
+      <p class="eyebrow">A message from my heart</p>
+      <h1 class="script-heading">Something for you mama...</h1>
+
+      <div class="envelope" id="envelope">
+        <div class="letter">
+          <p>You are one and only my man in a million !</p>
+          <span>❤️ 🐻 🐰</span>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+      </div>
+
+      <p class="lead">Touch the letter to open it  mama💌</p>
+
+      <div id="letter-message" class="message-card hidden">
+        Enoda life la vanthu enaku happiness ah kuduthu,
+        enkaga change aagi, na nu eruntha place la
+        namba nu mathi life ah romba azhaga aakuna
+        ye mama ku one small gift. ❤️
+        just oru chinna gift tha mama 
+      </div>
+
+      <button class="primary-btn hidden" id="letter-next"
+        data-next="page-question">
+        Next surprise 💗
+      </button>
+
+    </section>
+
+
+    <!-- PAGE 4: YES OR NO -->
+    <section class="page" id="page-question">
+
+      <p class="eyebrow">I made something for you</p>
+
+      <h1 class="script-heading">mama! ❤️</h1>
+
+      <p class="lead">
+        Do you want to see it?
+      </p>
+
+      <div class="cute-bear">🐻 🌹</div>
+
+      <div class="button-group">
+        <button class="yes-btn" id="yes-btn">YES 💗</button>
+        <button class="no-btn" id="no-btn">NO 🙈</button>
+      </div>
+
+      <p id="no-message" class="lead"></p>
+
+    </section>
+
+
+    <!-- PAGE 5: BLACK SCREEN HEART SURPRISE -->
+    <section class="page" id="page-gift">
+
+      <div class="cinema-reveal" id="cinema-reveal">
+
+        <div class="tiny-red-heart">♥</div>
+
+        <div class="burst-hearts" id="burst-hearts"></div>
+
+        <h1 class="typed-name" id="typed-name"></h1>
+
+        <p class="cinema-caption" id="cinema-caption">
+          A little surprise, made only for you...
+        </p>
+
+        <button class="primary-btn hidden" id="reveal-photo-btn">
+          Touch here ❤️
+        </button>
+
+      </div>
+
+      <div class="gift-reveal hidden" id="gift-reveal">
+
+        <h1 class="script-heading">For my favourite person ❤️</h1>
+
+        <img
+         src="asset/couple-anime.jpeg"
+          alt="Our special memories"
+          class="surprise-image"
+        >
+
+        <p class="message-card">
+          Unakkaga, en manasula irunthu senja
+          oru chinna surprise, mama! ❤️
+        </p>
+
+        <button class="primary-btn" data-next="page-final">
+          One last surprise ✨
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- PAGE 6: FINAL ANIME MEMORY -->
+    <section class="page" id="page-final">
+
+      <p class="eyebrow">My favourite person, forever</p>
+
+      <h1 class="script-heading">Our little world ❤️</h1>
+
+      <div class="photo-frame">
+        <img
+          src="asset/couple-anime.jpeg"
+          alt="Our anime memories"
+          class="anime-image"
+        >
+      </div>
+
+      <h2 class="final-heading">
+        In every universe, I choose you! mama
+      </h2>
+
+      <p class="lead">
+        En mama-ku, with lots and lots of love! ❤️
+      </p>
+
+      
+<div class="music-control">
+  <p>🎵 Our special song ❤️</p>
+
+  <iframe
+    width="300"
+    height="170"
+    src="https://www.youtube.com/embed/-4_sCjes8I4"
+    title="En Jeevan - Theri"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+
+  <p class="music-caption">
+    Every love story has a song. This is ours.
+    love you so much mama  💗
+  </p>
+</div>
+
+      <button class="primary-btn" id="replay-btn">
+        Watch our surprise again ❤️
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
